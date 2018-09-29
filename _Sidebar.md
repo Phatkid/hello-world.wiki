@@ -1,3 +1,0 @@
-## Sample sidebar
-
-## Test info
